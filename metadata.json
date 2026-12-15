@@ -1,0 +1,6 @@
+{
+  "name": "Vantage",
+  "description": "Turn any uploaded image into a first-person playable 3D world on PC or laptop with real-time Genie 4 world streaming and GPU-accelerated Three.js exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
